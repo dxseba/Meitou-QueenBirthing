@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "GIVE BIRTH"
+msgstr "РОДИТЬ"
+
+msgid "TOO HUNGRY"
+msgstr "СЛИШКОМ ГОЛОДНА"
+
+msgid "Hive Worker Drone"
+msgstr "Рабочий трутень улья"
+
+msgid "Worker Drone"
+msgstr "Рабочий трутень"
+
+msgid "Soldier Drone"
+msgstr "Трутень-солдат"
+
+msgid "Hive Prince"
+msgstr "Принц улья"
+
+msgid "Enable Give Birth"
+msgstr "Разрешить роды"
+
+msgid "Shows the GIVE BIRTH button in your Hive Queens' inventory windows."
+msgstr "Показана кнопка GIVE BIRTH в окнах инвентаря вашего Улья Квинса."
+
+msgid "Open editor on birth"
+msgstr "Открывать редактор после родов"
+
+msgid "Opens the character editor on each newborn."
+msgstr "Открывает редактор персонажей для каждого новорожденного."

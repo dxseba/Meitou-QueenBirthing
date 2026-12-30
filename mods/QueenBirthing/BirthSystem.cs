@@ -89,13 +89,13 @@ sealed class BirthSystem(BirthSettings settings, IReadOnlyList<BirthKind> kinds,
 
         if (medical.Hunger < kind.Cost)
         {
-            world.Post($"{queen.Name} is too hungry to give birth.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} слишком голодна, чтобы родить." : $"{queen.Name} is too hungry to give birth."));
             return;
         }
 
         if (Spawn(world, queen.SquadId, table.Next[slot].Position, template) is not { } newborn)
         {
-            world.Post($"{queen.Name} cannot give birth here.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} не может родить здесь." : $"{queen.Name} cannot give birth here."));
             log($"QueenBirth: no newborn from {template} (no walkable point)");
             return;
         }
@@ -104,7 +104,7 @@ sealed class BirthSystem(BirthSettings settings, IReadOnlyList<BirthKind> kinds,
         medical.KnockOut(QueenKnockout);
         SettleNewborn(world, newborn);
         log($"QueenBirth: spawned from {template} and knocked out for {NewbornKnockout} seconds");
-        world.Post($"{queen.Name} gave birth to a {kind.Label}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} родила. Детёныш — {kind.Label}." : $"{queen.Name} gave birth to a {kind.Label}."));
     }
 
     /// <summary>

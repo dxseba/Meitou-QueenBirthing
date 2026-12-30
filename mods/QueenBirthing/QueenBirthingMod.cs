@@ -34,6 +34,7 @@ public sealed class QueenBirthingMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
 
         var kinds = Kinds(context);
